@@ -1,0 +1,50 @@
+*guagliu.nvim*                                      A dark Neovim colorscheme
+
+==============================================================================
+CONTENTS                                                  *guagliu-contents*
+
+    1. Introduction ................. |guagliu-introduction|
+    2. Installation ................. |guagliu-installation|
+    3. Configuration ................ |guagliu-configuration|
+
+==============================================================================
+INTRODUCTION                                              *guagliu-introduction*
+
+guagliu.nvim is a dark colorscheme for Neovim built on the Guagliú palette.
+It ships highlight definitions for core Neovim groups, Tree-sitter, LSP
+diagnostics and semantic tokens, plus a matching terminal palette.
+
+==============================================================================
+INSTALLATION                                              *guagliu-installation*
+
+Use a plugin manager and then enable the colorscheme:
+
+lazy.nvim > 
+    { "dariobtw/guagliu.nvim",
+      priority = 1000,
+      lazy = false,
+      config = function()
+        require("guagliu").setup()
+        vim.cmd.colorscheme("guagliu")
+      end,
+    }
+
+packer.nvim >
+    use({ "dariobtw/guagliu.nvim",
+      config = function() vim.cmd.colorscheme("guagliu") end })
+
+vim-plug >
+    Plug 'dariobtw/guagliu.nvim'
+    colorscheme guagliu
+
+==============================================================================
+CONFIGURATION                                             *guagliu-configuration*
+
+setup() is optional; the colorscheme works out of the box.
+
+    require("guagliu").setup({
+      transparent = false, -- do not set a background for Normal
+      terminal_colors = true, -- apply the ANSI palette to the terminal
+    })
+
+vim:tw=78:ts=8:noet:ft=help:norl:
