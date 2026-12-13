@@ -86,6 +86,9 @@ require("guagliu").setup({
 
 Additional accent colors: `#f0c674`, `#de935f`.
 
+The standalone palette file lives at
+[dariobtw/guagliu](https://github.com/dariobtw/guagliu).
+
 ## License
 
 MIT
